@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Tags</title>
+</head>
+<body>
+
+  <h1>HTML Tags</h1>
+
+  <!-- ANCHOR TAG SECTION -->
+  <h2>&lt;a&gt; Tag</h2>
+  <p>
+    The &lt;a&gt; tag is used to create a hyperlink that connects a web page to another section 
+    on the same web page, or to another web page, or allows one to upload or download a file. 
+    The &lt;a&gt; tag has an href attribute that specifies the destination or where the 
+    user will be taken upon clicking it. A hyperlink can be a text, an image, a video, etc.
+  </p>
+
+  <h5>General Syntax of the &lt;a&gt; Tag</h5>
+  <p>&lt;a href="destination"&gt;link text&lt;/a&gt;</p>
+
+  <p>Task: Create a link that when clicked will take the user to the HTML documentation 
+  on anchor tag. Link name should be HTML Element:</p>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a" target="_blank">HTML Element</a>
+
+
+  <!-- LIST SECTION -->
+  <h2>Lists</h2>
+  <p>
+    A list is a sequence of items in a particular order. It can be horizontal or vertical. 
+    HTML lists organise content into ordered lists, unordered lists, or definition lists 
+    to make information clear and easy to read.
+  </p>
+  <p>Types of lists in HTML: 1. Ordered List &nbsp; 2. Unordered List &nbsp; 3. Definition List</p>
+
+  <!-- Ordered List -->
+  <h5>Ordered List</h5>
+  <p>
+    In an ordered list, a sequence of items are labeled using numbers or letters like 
+    a, b, c, d or Roman numerals.
+  </p>
+  <ol>
+    <li>Item 1</li>
+    <li>Item 2</li>
+  </ol>
+
+  <p>Task: Create a list of 5 common HTML tags:</p>
+  <ol>
+    <li>&lt;a&gt; tag</li>
+    <li>&lt;form&gt; tag</li>
+    <li>&lt;table&gt; tag</li>
+    <li>&lt;div&gt; tag</li>
+    <li>&lt;img&gt; tag</li>
+  </ol>
+
+  <!-- Unordered List -->
+  <h6>Unordered List</h6>
+  <p>An unordered list uses bullets instead of numbering of items.</p>
+
+  <p>Task: Create a list of least favourite tags:</p>
+  <ul type="square">
+    <li>img</li>
+    <li>table</li>
+    <li>form</li>
+    <li>div</li>
+  </ul>
+
+  <!-- Definition List -->
+  <dl>
+    <dt>Internet Application Programming</dt>
+    <dd>
+      It is the process of designing, building, and deploying software applications 
+      that run over the internet.
+    </dd>
+  </dl>
+
+
+  <!-- FORMS SECTION -->
+  <h2>HTML Forms</h2>
+  <p>
+    HTML forms are used to get input from the user to the web application. 
+    This input is processed by the business logic of the web app and may be stored in a database.
+  </p>
+
+  <p>
+    Task: Create a list of all the components/parts of an HTML form using a definition list 
+    to capture the part name, its purpose, and its attributes:
+  </p>
+
+  <dl>
+
+    <dt>1. &lt;form&gt; - Form Container</dt>
+    <dd><b>Purpose:</b> The root wrapper element that holds all form controls. 
+    Data entered inside it is submitted together as one unit.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>action - URL where form data is sent on submission</li>
+        <li>method - HTTP method: GET or POST</li>
+        <li>enctype - Encoding type e.g. multipart/form-data for file uploads</li>
+        <li>name - Name to identify the form</li>
+        <li>novalidate - Disables browser built-in validation</li>
+      </ul>
+    </dd>
+
+    <dt>2. &lt;input&gt; - Input Field</dt>
+    <dd><b>Purpose:</b> The most versatile form control. Collects various types of data 
+    from the user depending on the type attribute.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>type - text, password, email, number, date, checkbox, radio, file, submit, reset, hidden</li>
+        <li>name - Key used when submitting the form data</li>
+        <li>value - Default or current value of the field</li>
+        <li>placeholder - Hint text shown inside the field</li>
+        <li>required - Makes the field mandatory before submission</li>
+        <li>readonly - Prevents the user from editing the value</li>
+        <li>disabled - Disables the field entirely</li>
+        <li>maxlength / minlength - Limits the number of characters allowed</li>
+        <li>min / max - Range limits for number or date inputs</li>
+        <li>id - Used to link the field to a label</li>
+      </ul>
+    </dd>
+
+    <dt>3. &lt;label&gt; - Field Label</dt>
+    <dd><b>Purpose:</b> Provides a descriptive text label for a form control. 
+    Clicking the label focuses the linked input field.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>for - Must match the id of the input it describes</li>
+      </ul>
+    </dd>
+
+    <dt>4. &lt;textarea&gt; - Multi-line Text Input</dt>
+    <dd><b>Purpose:</b> Allows the user to enter longer blocks of text such as 
+    comments, messages, or descriptions.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>name - Key used when submitting the form data</li>
+        <li>rows - Visible number of text lines (height)</li>
+        <li>cols - Visible width in characters</li>
+        <li>placeholder - Hint text shown inside the area</li>
+        <li>required - Makes the field mandatory</li>
+        <li>readonly / disabled - Restrict editing</li>
+        <li>maxlength - Limits total characters allowed</li>
+      </ul>
+    </dd>
+
+    <dt>5. &lt;select&gt; - Dropdown List</dt>
+    <dd><b>Purpose:</b> Presents the user with a list of predefined options 
+    in a dropdown menu to choose from.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>name - Key used when submitting the form data</li>
+        <li>multiple - Allows selecting more than one option</li>
+        <li>size - Number of visible options shown at once</li>
+        <li>required - Forces the user to select an option</li>
+        <li>disabled - Disables the dropdown</li>
+      </ul>
+    </dd>
+
+    <dt>6. &lt;option&gt; - Dropdown Option</dt>
+    <dd><b>Purpose:</b> Defines an individual item inside a select dropdown. 
+    Each option appears as a choice in the list.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>value - The data submitted when this option is selected</li>
+        <li>selected - Pre-selects this option when the page loads</li>
+        <li>disabled - Makes this option unselectable</li>
+      </ul>
+    </dd>
+
+    <dt>7. &lt;optgroup&gt; - Option Group</dt>
+    <dd><b>Purpose:</b> Groups related options inside a select list under a labelled 
+    heading, making long dropdowns easier to navigate.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>label - The heading text displayed for the group</li>
+        <li>disabled - Disables all options in the group</li>
+      </ul>
+    </dd>
+
+    <dt>8. &lt;button&gt; - Clickable Button</dt>
+    <dd><b>Purpose:</b> A clickable button used to trigger an action such as 
+    submitting or resetting the form.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>type - submit (sends the form), reset (clears the form), button (custom action)</li>
+        <li>name / value - Passed as form data when submitted</li>
+        <li>disabled - Prevents the button from being clicked</li>
+        <li>form - Associates the button with a form by its id</li>
+      </ul>
+    </dd>
+
+    <dt>9. &lt;fieldset&gt; - Field Grouping Container</dt>
+    <dd><b>Purpose:</b> Groups related form controls together visually and semantically, 
+    drawing a border around them. Useful for organising long forms.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>disabled - Disables all controls inside the fieldset</li>
+        <li>name - Identifies the fieldset group</li>
+        <li>form - Associates the fieldset with a specific form</li>
+      </ul>
+    </dd>
+
+    <dt>10. &lt;legend&gt; - Fieldset Caption</dt>
+    <dd><b>Purpose:</b> Provides a visible title or caption for a fieldset, 
+    displayed at the top of the border box it creates.</dd>
+    <dd>No special attributes beyond global ones like class and id.</dd>
+
+    <dt>11. &lt;datalist&gt; - Autocomplete Suggestions</dt>
+    <dd><b>Purpose:</b> Provides a list of predefined suggestions for an input field. 
+    The user can type freely or choose a suggestion from a dropdown.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>id - Must match the list attribute of the linked input</li>
+      </ul>
+    </dd>
+
+    <dt>12. &lt;output&gt; - Calculation Result Display</dt>
+    <dd><b>Purpose:</b> Displays the result of a calculation or user action 
+    performed by a script. Often used alongside range sliders or number inputs.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>for - Lists the ids of the inputs that contributed to this output</li>
+        <li>name - Key used when submitting the form</li>
+        <li>form - Associates the output with a specific form</li>
+      </ul>
+    </dd>
+
+  </dl>
+
+</body>
+<footer>
+  <p>Web Technologies - HTML Tags Notes | DBIT</p>
+</footer>
+</html>
